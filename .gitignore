@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.micromamba/
+.mamba/
+.mamba_env/
+*.conda
+*.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# PyCharm / VSCode project settings
+.idea/
+.vscode/
+
+# Data & model artifacts
+*.csv
+*.tsv
+*.json
+*.xlsx
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+models/
+data/
+outputs/sample_predictions.csv
+outputs/screenshots/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Hidden system files
+*.swp
+*.bak
+*.tmp
+
+# Mac/Linux/Windows cache files
+.cache/
+*.pid
+*.gz
